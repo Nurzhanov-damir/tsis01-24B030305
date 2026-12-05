@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Damir Nurzhanov | Information Systems student</title>
+  <meta name="description" content="Personal website of Damir Nurzhanov, an Information Systems student at KBTU.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+  <header>
+    <div class="bar">
+      <button type="button" class="menu" data-testid="menu" aria-expanded="false" aria-controls="nav" data-i18n="menu">Menu</button>
+      <div class="langs" role="group" aria-label="Language / Язык / Тіл">
+        <button type="button" data-testid="lang-kk" data-lang="kk" lang="kk" aria-pressed="false">ҚАЗ</button>
+        <button type="button" data-testid="lang-ru" data-lang="ru" lang="ru" aria-pressed="false">РУС</button>
+        <button type="button" data-testid="lang-en" data-lang="en" lang="en" aria-pressed="true">ENG</button>
+      </div>
+    </div>
+    <nav id="nav">
+      <ul>
+        <li><a href="#education" data-i18n="nav_education">Education</a></li>
+        <li><a href="#subjects" data-i18n="nav_subjects">Courses</a></li>
+        <li><a href="#activities" data-i18n="nav_activities">Activities</a></li>
+        <li><a href="#projects" data-i18n="nav_projects">Projects</a></li>
+        <li><a href="#plans" data-i18n="nav_plans">Plans</a></li>
+        <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main">
+    <section id="intro" data-section="intro" aria-labelledby="intro-h">
+      <h1 id="intro-h" data-i18n="name">Damir Nurzhanov</h1>
+      <p data-i18n="intro">I study Information Systems at KBTU in Almaty. I am building my skills in backend development and computer networking.</p>
+    </section>
+    <section id="education" data-section="education" aria-labelledby="education-h">
+      <h2 id="education-h" data-i18n="nav_education">Education</h2>
+      <h3 data-i18n="uni">Kazakh-British Technical University (KBTU), Almaty</h3>
+      <p data-i18n="major">Major: Information Systems</p>
+      <h3 data-i18n="school_h">Previous school</h3>
+      <p data-i18n="school">School No. 4, Aksai, West Kazakhstan Region</p>
+    </section>
+    <section id="subjects" data-section="subjects" aria-labelledby="subjects-h">
+      <h2 id="subjects-h" data-i18n="nav_subjects">Courses</h2>
+      <ul>
+        <li data-i18n="c_net">Computer networking: Cisco IOS and Packet Tracer labs</li>
+        <li data-i18n="c_java">Java programming</li>
+        <li data-i18n="c_web">Web development with Python and Django</li>
+        <li data-i18n="c_sec">Cybersecurity</li>
+        <li data-i18n="c_se">Software Engineering</li>
+      </ul>
+    </section>
+    <section id="activities" data-section="activities" aria-labelledby="activities-h">
+      <h2 id="activities-h" data-i18n="nav_activities">Activities</h2>
+      <h3 data-i18n="hob_h">Hobbies</h3>
+      <p data-i18n="hob">Video games: Overwatch, Deep Rock Galactic, Warcraft III, Warhammer 40,000: Darktide and Warhammer: Vermintide 2. Music: Tame Impala, Arctic Monkeys, PinkPantheress.</p>
+      <h3 data-i18n="ach_h">Achievements</h3>
+      <p data-i18n="ach">Silver in swimming competitions. Wrote popular mods for Minecraft and Terraria. Bench press 120 kg, leg press 200 kg.</p>
+      <h3 data-i18n="ext_h">Extracurricular activities</h3>
+      <p data-i18n="ext">I have tried taking commissioned work, for example an AI coach for game analysis. I have also been preparing for IELTS.</p>
+    </section>
+    <section id="projects" data-section="projects" aria-labelledby="projects-h">
+      <h2 id="projects-h" data-i18n="nav_projects">Projects</h2>
+      <h3 data-i18n="p_title">Movie review website</h3>
+      <p data-i18n="p_text">A university group project built with Django. My work included the data models, the admin setup and task specifications for teammates.</p>
+      <p><a href="https://github.com/Nurzhanov-damir/movie-review-site" data-i18n="p_link">Source code on GitHub</a></p>
+    </section>
+    <section id="plans" data-section="plans" aria-labelledby="plans-h">
+      <h2 id="plans-h" data-i18n="nav_plans">Plans</h2>
+      <p data-i18n="plans">I want to keep growing in backend development and networking, and one day work as a game designer.</p>
+    </section>
+    <section id="contact" data-section="contact" aria-labelledby="contact-h">
+      <h2 id="contact-h" data-i18n="nav_contact">Contact</h2>
+      <p data-i18n="contact">You can reach me through my GitHub profile.</p>
+      <p><a href="https://github.com/Nurzhanov-damir">github.com/Nurzhanov-damir</a></p>
+    </section>
+    <section id="privacy" data-section="privacy" aria-labelledby="privacy-h">
+      <h2 id="privacy-h" data-i18n="privacy_h">Privacy</h2>
+      <p data-i18n="privacy">This site has no forms, analytics or advertising code of its own. Your language choice is saved only in your browser. The hosting provider may keep technical logs.</p>
+    </section>
+  </main>
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
