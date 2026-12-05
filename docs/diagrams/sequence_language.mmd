@@ -1,0 +1,12 @@
+sequenceDiagram
+  actor V as Visitor
+  participant P as index.html
+  participant M as main.js
+  participant T as i18n.js
+  participant S as localStorage
+  V->>P: click RU
+  P->>M: click event
+  M->>T: read I18N.ru
+  T-->>M: strings
+  M->>P: replace text, title, html lang
+  M->>S: save "ru"

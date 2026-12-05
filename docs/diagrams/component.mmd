@@ -1,0 +1,6 @@
+flowchart LR
+  HTML[index.html: structure] --> CSS[style.css: presentation]
+  HTML --> I18N[i18n.js: content in kk ru en]
+  HTML --> MAIN[main.js: language and menu]
+  MAIN --> I18N
+  MAIN --> LS[(localStorage)]
