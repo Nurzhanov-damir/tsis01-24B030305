@@ -23,5 +23,7 @@ Only the selected language, in localStorage. If storage is blocked the site stil
 2. JavaScript dictionary instead of separate pages per language. Gain: one HTML file, content separate from structure. Cost: without JavaScript only English is shown, and search engines see mainly English.
 3. No CSS framework. Gain: small, no third-party licenses, every rule can be explained. Cost: styles are written by hand.
 
+4. Content-Security-Policy limited to own files. Gain: injected external code is blocked. Cost: any future external resource must be added to the policy.
+
 ## Reused components
 None.

@@ -15,3 +15,20 @@ T-13,,responsive,"375 px, Kazakh",No horizontal scroll,No horizontal scroll,PASS
 T-14,,accessibility,Use Tab and Enter only on deployed site,All controls reachable with visible focus,,,,,
 T-15,,compatibility,Open deployed site in a second browser,Same behaviour,,,,,
 T-16,,deployment,Open public HTTPS URL on a phone,Loads with valid certificate,,,,,
+T-17,,performance,Record requests on page load,Only local files,No external requests,PASS,2026-12-05,docs/evidence/run_tests.py,
+T-18,,metadata,"Check charset, viewport, title","Present, UTF-8",Present,PASS,2026-12-05,docs/evidence/run_tests.py,
+T-19,,language,"Select RU, read title and description",Translated,Translated,PASS,2026-12-05,docs/evidence/run_tests.py,
+T-20,,structure,Match every data-i18n key with the dictionary,All exist,All exist,PASS,2026-12-05,docs/evidence/run_tests.py,
+T-21,,navigation,Check every in-page link target,Target exists,All exist,PASS,2026-12-05,docs/evidence/run_tests.py,
+T-22,,privacy,Read Contact block of the local page,"HTTPS GitHub link, no phone number",As expected,PASS,2026-12-05,docs/evidence/run_tests.py,
+T-23,,error handling,"Save unknown language, reload",English,English shown,PASS,2026-12-05,docs/evidence/run_tests.py,
+T-24,,error handling,"Block localStorage, select KK",Switches without errors,"Switched, no errors",PASS,2026-12-05,docs/evidence/run_tests.py,
+T-25,,compatibility,Open with JavaScript disabled at 375 px,English text and links visible,Visible,PASS,2026-12-05,docs/evidence/run_tests.py,
+T-26,,accessibility,Press Tab once,Skip link focused,Skip link focused,PASS,2026-12-05,docs/evidence/run_tests.py,
+T-27,,accessibility,"Tab to first language button, press Enter","Visible focus, language changes","Outline visible, Kazakh shown",PASS,2026-12-05,docs/evidence/run_tests.py,
+T-28,,responsive,"320 px width in en, ru, kk",No horizontal scroll,No horizontal scroll,PASS,2026-12-05,docs/evidence/run_tests.py,
+T-29,,accessibility,"Open menu, press Escape, check focus outline colour",Outline #9a5b00,As expected,PASS,2026-12-05,docs/evidence/run_tests.py,R-01
+T-30,,accessibility,"Open menu at 375 px, press Escape","Menu closes, focus returns",As expected,PASS,2026-12-05,docs/evidence/run_tests.py,R-02
+T-31,,compatibility,Disable JavaScript,Language buttons hidden,Hidden,PASS,2026-12-05,docs/evidence/run_tests.py,R-03
+T-32,,security,Look for CSP meta tag,"Present, page has no errors",Present,PASS,2026-12-05,docs/evidence/run_tests.py,R-05
+T-33,,content,Count courses in both lists,"2 completed, 3 current",As expected,PASS,2026-12-05,docs/evidence/run_tests.py,R-07
