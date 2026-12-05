@@ -1,8 +1,8 @@
 (function () {
   'use strict';
-  var LANGS = ['kk', 'ru', 'en'];
   var menu = document.querySelector('.menu');
   var nav = document.getElementById('nav');
+  var langButtons = document.querySelectorAll('[data-lang]');
   document.documentElement.classList.add('js');
 
   // Storage can be blocked by the browser, so every access is guarded.
@@ -14,7 +14,7 @@
   }
 
   function setLang(lang) {
-    if (LANGS.indexOf(lang) === -1) lang = 'en';
+    if (!Object.prototype.hasOwnProperty.call(window.I18N, lang)) lang = 'en';
     var text = window.I18N[lang];
     document.documentElement.lang = lang;
     document.title = text.title;
@@ -22,7 +22,7 @@
     document.querySelectorAll('[data-i18n]').forEach(function (el) {
       el.textContent = text[el.dataset.i18n];
     });
-    document.querySelectorAll('[data-lang]').forEach(function (b) {
+    langButtons.forEach(function (b) {
       b.setAttribute('aria-pressed', String(b.dataset.lang === lang));
     });
     saveLang(lang);
@@ -33,11 +33,18 @@
     menu.setAttribute('aria-expanded', String(open));
   }
 
-  document.querySelectorAll('[data-lang]').forEach(function (b) {
+  langButtons.forEach(function (b) {
     b.addEventListener('click', function () { setLang(b.dataset.lang); });
   });
-  menu.addEventListener('click', function () { setMenu(!nav.classList.contains('open')); });
+  menu.addEventListener('click', function () { setMenu(menu.getAttribute('aria-expanded') !== 'true'); });
   nav.addEventListener('click', function (e) { if (e.target.tagName === 'A') setMenu(false); });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') {
+      setMenu(false);
+      menu.focus();
+    }
+  });
 
   setLang(readLang() || 'en');
 }());

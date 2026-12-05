@@ -3,7 +3,7 @@
 html { scroll-behavior: smooth; }
 body { margin: 0; background: var(--bg); color: var(--text); font: 1rem/1.6 system-ui, sans-serif; overflow-wrap: anywhere; }
 a { color: var(--accent); }
-a:focus-visible, button:focus-visible { outline: 3px solid #d98c00; outline-offset: 2px; }
+a:focus-visible, button:focus-visible { outline: 3px solid #9a5b00; outline-offset: 2px; }
 .skip { position: absolute; left: -999px; }
 .skip:focus { left: 1rem; top: 1rem; background: var(--card); z-index: 2; }
 header, main { max-width: 46rem; margin: 0 auto; padding: 1rem; }
@@ -12,6 +12,7 @@ button { font: inherit; padding: .5rem .75rem; border: 1px solid var(--accent); 
 button[aria-pressed="true"] { background: var(--accent); color: #fff; }
 .langs { display: flex; gap: .25rem; }
 .menu { display: none; margin-right: auto; }
+html:not(.js) .langs { display: none; }
 nav ul { display: flex; flex-wrap: wrap; gap: 1rem; list-style: none; padding: 0; }
 section { background: var(--card); border-radius: .75rem; padding: 1.25rem; margin-bottom: 1rem; scroll-margin-top: 1rem; }
 #intro { border-top: .4rem solid var(--accent); }
