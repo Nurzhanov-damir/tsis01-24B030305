@@ -1,0 +1,19 @@
+{
+  "student_id": "24B030305",
+  "full_name": "Нуржанов Дамир Жангалиевич",
+  "group": "Tue, 16 - 19",
+  "site_url": "https://24b030305.infinityfreeapp.com",
+  "repo_url": "https://github.com/Nurzhanov-damir/tsis01-24B030305",
+  "release_tag": "v1.0",
+  "vibe_platform": "",
+  "vibe_project_url": "",
+  "languages": [
+    "kk",
+    "ru",
+    "en"
+  ],
+  "has_auth": false,
+  "known_limitations": [
+    "Without JavaScript only the English text is shown"
+  ]
+}

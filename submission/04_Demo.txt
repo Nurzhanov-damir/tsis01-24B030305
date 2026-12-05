@@ -1,0 +1,4 @@
+URL: https://24b030305.infinityfreeapp.com
+Commit: v1.0
+Test credentials: not required
+Known limitations: Without JavaScript only the English text is shown
