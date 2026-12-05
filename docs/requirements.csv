@@ -1,0 +1,30 @@
+id,type,parent,text,priority,iteration
+FR-01,FR,,"Visitor can switch between Kazakh, Russian and English",high,1
+FR-02,FR,,Selected language is remembered after reload,medium,2
+FR-03,FR,,Site shows an introduction,high,1
+FR-04,FR,,"Site shows education: KBTU, major and previous school",high,1
+FR-05,FR,,Site lists selected courses,medium,1
+FR-06,FR,,"Site shows hobbies, achievements and activities",medium,2
+FR-07,FR,,Site shows a project with a public source link,medium,2
+FR-08,FR,,Site shows future plans,medium,2
+FR-09,FR,,Site gives a contact link and a privacy statement,medium,2
+FR-10,FR,,"Visitor can navigate to each section, including through a mobile menu",high,1
+NFR-01,NFR,,Responsiveness: no horizontal scrolling at 375 px width,high,1
+NFR-02,NFR,,Usability: language buttons are visible without opening a menu,medium,2
+NFR-03,NFR,,"Accessibility: semantic HTML, keyboard operation, visible focus and correct html lang",medium,2
+NFR-04,NFR,,"Privacy: no phone number, address, grades or documents",high,1
+NFR-05,NFR,,Security: no secrets in the repository and no insecure assets,high,2
+NFR-06,NFR,,"Performance: no external libraries, fonts or images",medium,2
+NFR-07,NFR,,"Maintainability: text is kept in i18n.js, separate from styles and logic",medium,1
+US-01,US,FR-01,As a visitor I want to read the site in my language,high,1
+AC-01,AC,US-01,"Given the home page, When I select RU or KK, Then the page text and html lang change",high,1
+US-02,US,FR-02,As a returning visitor I want my language remembered,medium,2
+AC-02,AC,US-02,"Given I selected KK, When I reload the page, Then the page is still in Kazakh",medium,2
+US-03,US,FR-10,As a mobile visitor I want a menu to reach sections,high,1
+AC-03,AC,US-03,"Given a 375 px screen, When I open the menu and choose a section, Then the section opens and the menu closes",high,1
+US-04,US,FR-04,As a teacher I want to see the education background,medium,1
+AC-04,AC,US-04,"Given the home page, When I choose Education, Then KBTU, the major and the school are shown",medium,1
+US-05,US,FR-07,As a recruiter I want to inspect a project,medium,2
+AC-05,AC,US-05,"Given the Projects section, When I follow the source link, Then a public HTTPS repository opens",medium,2
+US-06,US,FR-09,As a visitor I want to contact the author safely,medium,2
+AC-06,AC,US-06,"Given the Contact section, When I read it, Then an HTTPS profile link and no phone or address are shown",medium,2
